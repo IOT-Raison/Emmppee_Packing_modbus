@@ -174,6 +174,7 @@ private void writePackingData(int[] r) throws Exception {
 
 double accumulatedWeight =
         totalAccumulatedWeight / 100.0;
+        
     long cumulativeBags = r[16];  // 40026 only
     double scaleAPrevWeight = r[18] / 100.0;
     double scaleBPrevWeight = r[20] / 100.0;
